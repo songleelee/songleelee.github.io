@@ -199,6 +199,10 @@ document.querySelectorAll("[data-filter-btn], [data-select-item]").forEach(funct
 // Kookmin Review 호별 기사 뷰어
 (function () {
   const ISSUES = {
+    "296": { title: "No.296 · May 10, 2023", pages: ["r296-p1.jpeg","r296-p2.jpeg","r296-p3.jpeg","r296-p4.jpeg","r296-p5.jpeg","r296-p6.jpeg","r296-p7.jpeg","r296-p8.jpeg"] },
+    "297": { title: "No.297 · Sep 11, 2023", pages: ["r297-p1.jpeg","r297-p2.jpeg","r297-p3.jpeg","r297-p4.jpeg","r297-p5.jpeg","r297-p6.jpeg","r297-p7.jpeg","r297-p8.jpeg"] },
+    "298": { title: "No.298 · Oct 4, 2023",  pages: ["r298-p1.jpeg","r298-p2.jpeg","r298-p3.jpeg","r298-p4.jpeg","r298-p5.jpeg","r298-p6.jpeg","r298-p7.jpeg","r298-p8.jpeg"] },
+    "299": { title: "No.299 · Nov 13, 2023", pages: ["r299-p1.jpeg","r299-p2.jpeg","r299-p3.jpeg","r299-p4.jpeg","r299-p5.jpeg","r299-p6.jpeg","r299-p7.jpeg","r299-p8.jpeg"] },
     "300": { title: "No.300 · Mar 11, 2024", pages: ["r300-p1.jpg","r300-p2.jpg","r300-p3.jpg","r300-p4-5.jpg","r300-p6.jpg","r300-p7.jpg","r300-p8.jpg"] },
     "301": { title: "No.301 · Apr 8, 2024",  pages: ["r301-p1.jpg","r301-p2.jpg","r301-p3.jpg","r301-p4.jpg","r301-p5.jpg","r301-p6.jpg","r301-p7.jpg","r301-p8.jpg"] },
     "302": { title: "No.302 · May 27, 2024", pages: ["r302-p1.jpg","r302-p2.jpg","r302-p3.jpg","r302-p4.jpg","r302-p5.jpg","r302-p6.jpg","r302-p7.jpg","r302-p8.jpg"] },
