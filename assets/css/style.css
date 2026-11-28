@@ -2142,3 +2142,61 @@ textarea.form-input::-webkit-resizer { display: none; }
   object-position: center;
 }
 
+
+/* ===== 프로필 카드: 연락처 아이콘 · Show Contacts 버튼 강조 ===== */
+
+/* 1) 이메일·전화·생일·위치 아이콘 박스: 크게 + 배경 진하게 + 아이콘 밝게 */
+.contact-item .icon-box {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  font-size: 30px;                          /* 아이콘 크기 */
+  color: hsl(330, 100%, 95%);                /* 밝은 핑크빛 흰색 (순백은 #fff) */
+  background: linear-gradient(135deg, hsl(224, 70%, 40%), hsl(224, 85%, 10%));  /* 테두리 */
+  box-shadow: 0 6px 16px hsla(224, 82%, 15%, 0.35);
+}
+
+.contact-item .icon-box::before {
+  background: hsl(224, 82%, 13%);            /* 박스 안쪽 진한 네이비 */
+}
+
+.contact-item .icon-box ion-icon { --ionicon-stroke-width: 40px; }  /* 선 굵게 */
+
+/* 아이콘이 커진 만큼 글자 영역 폭 맞추기 */
+.contact-item { gap: 18px; }
+.contact-info {
+  flex: 1;
+  min-width: 0;
+  width: auto;
+  max-width: none;
+}
+
+/* 2) Show Contacts 버튼: 진한 배경 + 흰 글씨 + 굵게 */
+.info_more-btn {
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;                          /* About me · 이름과 같은 굵기 */
+  letter-spacing: 0.3px;
+  padding: 12px 22px;
+  background: hsl(224, 60%, 40%);            /* 테두리 */
+}
+
+.info_more-btn::before {
+  background: hsl(224, 82%, 15%);            /* 버튼 안쪽 진한 네이비 */
+}
+
+.info_more-btn span {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.info_more-btn:hover,
+.info_more-btn:focus {
+  background: hsl(330, 70%, 75%);
+}
+
+.info_more-btn:hover::before,
+.info_more-btn:focus::before {
+  background: hsl(224, 82%, 22%);
+}
+
