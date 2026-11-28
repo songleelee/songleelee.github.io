@@ -282,3 +282,11 @@ document.querySelectorAll("[data-filter-btn], [data-select-item]").forEach(funct
   sync("all");
 })();
   
+/* 프로필 사진 탭하면 증명사진 보기 (폰용) */
+(function () {
+  const flip = document.querySelector(".avatar-flip");
+  if (!flip) return;
+  flip.addEventListener("click", function () {
+    flip.classList.toggle("show-real");
+  });
+})();
