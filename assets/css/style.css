@@ -1972,7 +1972,7 @@ textarea.form-input::-webkit-resizer { display: none; }
   /* ===== Portfolio: 탭 설명, 배지, 영상, 다른 플랫폼 아이콘 ===== */
 
 /* 탭별 설명: 선택된 것만 보임 */
-.pf-desc-box { margin-bottom: 22px; }
+.pf-desc-box { margin-bottom: 0; }
 .pf-desc {
   display: none;
   color: var(--light-gray);
