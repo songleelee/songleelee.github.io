@@ -2281,3 +2281,43 @@ textarea.form-input::-webkit-resizer { display: none; }
 }
 .avatar-flip:hover .avatar-real,
 .avatar-flip.show-real .avatar-real { opacity: 1; }
+
+/* 증명사진 크기 고정 (폰 포함) */
+.about-text .about-photo {
+  width: 150px !important;
+  max-width: 40% !important;
+  height: auto !important;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  float: right;
+}
+
+.avatar-box.avatar-flip {
+  position: relative;
+  overflow: hidden;
+}
+
+.avatar-box.avatar-flip .avatar-real {
+  position: absolute !important;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none;
+  object-fit: cover;
+  opacity: 0;
+}
+
+.avatar-box.avatar-flip:hover .avatar-real,
+.avatar-box.avatar-flip.show-real .avatar-real {
+  opacity: 1;
+}
+
+@media (max-width: 580px) {
+  .about-text .about-photo {
+    float: none;
+    display: block;
+    width: 120px !important;
+    max-width: 120px !important;
+    margin: 0 auto 16px;
+  }
+}
