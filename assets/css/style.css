@@ -2110,5 +2110,11 @@ textarea.form-input::-webkit-resizer { display: none; }
   margin-bottom: 14px;
 }
 
+.project-img video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
 
 
