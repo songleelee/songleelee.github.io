@@ -2117,4 +2117,28 @@ textarea.form-input::-webkit-resizer { display: none; }
   display: block;
 }
 
+/* ===== 표지·썸네일 전체 보이기 ===== */
+.rv-open .project-img,
+.reel-card .project-img,
+.project-item[data-category="hopping in seoul"] .project-img {
+  position: relative;
+  height: auto;
+  background: hsl(330, 60%, 97%);
+}
+/* 국민리뷰 표지: 신문 세로 비율 */
+.rv-open .project-img { aspect-ratio: 1 / 1.414; }
+/* 인스타 릴스 썸네일 (Hopping in Seoul, 국민리뷰 릴스) */
+.reel-card .project-img,
+.project-item[data-category="hopping in seoul"] .project-img { aspect-ratio: 3 / 4; }
+
+.rv-open .project-img img,
+.reel-card .project-img img,
+.project-item[data-category="hopping in seoul"] .project-img img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
 
