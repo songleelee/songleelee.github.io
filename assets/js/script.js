@@ -290,3 +290,16 @@ document.querySelectorAll("[data-filter-btn], [data-select-item]").forEach(funct
     flip.classList.toggle("show-real");
   });
 })();
+
+/* 링크 뒤에 #portfolio 를 붙이면 해당 탭이 바로 열리게 */
+function openTabFromHash() {
+  const target = window.location.hash.replace("#", "").toLowerCase();
+  if (!target) return;
+  navigationLinks.forEach(function (link) {
+    if (link.innerHTML.toLowerCase() === target) {
+      link.click();
+    }
+  });
+}
+openTabFromHash();
+window.addEventListener("hashchange", openTabFromHash);
